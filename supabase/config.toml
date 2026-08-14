@@ -1,0 +1,9 @@
+project_id = "ucqdyvzwydfgmaklolnc"
+
+[auth]
+# Access token (JWT) expires in 1 hour (default)
+jwt_expiry = 3600
+
+[auth.sessions]
+# Force log out after 7 days, regardless of activity
+timebox = "168h"

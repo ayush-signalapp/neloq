@@ -1,0 +1,25 @@
+{
+  "name": "neloq-inngest",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Neloq-specific CLI for managing Inngest workflows",
+  "type": "module",
+  "bin": {
+    "neloq-inngest": "./bin/neloq-inngest.ts"
+  },
+  "scripts": {
+    "cli": "tsx bin/neloq-inngest.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "commander": "^13.1.0",
+    "chalk": "^5.4.1",
+    "cli-table3": "^0.6.5",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.3",
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3"
+  }
+}

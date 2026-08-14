@@ -1,0 +1,19 @@
+# Prevent Vercel dev/build from treating reference/legacy backend copies as serverless functions.
+# Only the root `/api/**` directory is intended to be deployed as Vercel Functions.
+Database Dump/**
+Workflow Automation/**
+Documentation/**
+
+# 📄 Ignore Meta & Config Files
+*.md
+*.pdf
+*.rtf
+bun.lockb
+.cursorrules
+
+# ⚙️ System & Build Artifacts
+.DS_Store
+node_modules/
+.vercel/
+dist/
+build/

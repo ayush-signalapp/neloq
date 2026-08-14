@@ -1,0 +1,10 @@
+node_modules
+dist
+dist-ssr
+coverage
+.vercel
+playwright-report
+test-results
+blob-report
+api/_lib/types/database.ts
+src/components/ui/

@@ -1,0 +1,66 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+
+# Test coverage reports
+coverage
+
+# Playwright
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/e2e/.auth/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Vercel
+.vercel
+
+# Environment Files (Ignore the actual files, but let the CLI see them)
+.env
+.env.local
+.env.*.local
+.env.inngest
+!.env.example
+
+# Documentation and internal files
+Database Dump/
+Workflow Automation/
+
+# Editor/AI configs
+.cursorrules
+.cursor/
+.claude/settings.local.json
+
+# Cache
+.npm-cache/
+.env*.local
+
+# Compiled TypeScript output in source directories
+api/**/*.js
+api/**/*.d.ts
+src/**/*.js
+src/**/*.d.ts
+types/**/*.js
+types/**/*.d.ts
+!src/vite-env.d.ts
+tsconfig.tsbuildinfo

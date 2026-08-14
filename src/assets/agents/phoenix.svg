@@ -1,0 +1,40 @@
+<svg viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle - Sage -->
+  <circle cx="64" cy="64" r="64" fill="#5B6B4F"/>
+
+  <!-- Figure silhouette - Darker Sage -->
+  <!-- Head -->
+  <circle cx="64" cy="42" r="14" fill="#475A3D"/>
+
+  <!-- Neck -->
+  <rect x="58" y="54" width="12" height="10" fill="#475A3D"/>
+
+  <!-- Shoulders/Torso - Upward curve suggesting "rising" -->
+  <path
+    d="M34 108
+       C34 80, 48 66, 64 66
+       C80 66, 94 80, 94 108
+       L34 108 Z"
+    fill="#475A3D"
+  />
+
+  <!-- Upward arc accent suggesting "rising/rebirth" -->
+  <path
+    d="M44 54 C52 48, 76 48, 84 54"
+    stroke="#D9F99D"
+    stroke-width="2"
+    stroke-linecap="round"
+    opacity="0.2"
+    fill="none"
+  />
+
+  <!-- Subtle shoulder highlight -->
+  <path
+    d="M42 86 C52 76, 76 76, 86 86"
+    stroke="#D9F99D"
+    stroke-width="2"
+    stroke-linecap="round"
+    opacity="0.15"
+    fill="none"
+  />
+</svg>

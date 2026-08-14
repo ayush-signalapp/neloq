@@ -1,0 +1,59 @@
+# Dependabot — automated dependency update PRs
+# Docs: https://docs.github.com/en/code-security/dependabot/dependabot-version-updates
+
+version: 2
+
+updates:
+  # --- npm (production + dev dependencies) ---
+  - package-ecosystem: 'npm'
+    directory: '/'
+    schedule:
+      interval: 'weekly'
+      day: 'monday'
+      time: '06:00'
+      timezone: 'Asia/Kolkata'
+    open-pull-requests-limit: 10
+    reviewers:
+      - 'ayush-sharma'
+    labels:
+      - 'dependencies'
+    # Group related packages into single PRs to reduce noise
+    groups:
+      radix-ui:
+        patterns:
+          - '@radix-ui/*'
+      testing:
+        patterns:
+          - '@testing-library/*'
+          - 'vitest'
+          - '@vitest/*'
+          - '@playwright/*'
+      sentry:
+        patterns:
+          - '@sentry/*'
+      eslint:
+        patterns:
+          - 'eslint*'
+          - '@eslint/*'
+          - 'typescript-eslint'
+      build-tools:
+        patterns:
+          - 'vite'
+          - '@vitejs/*'
+          - 'tailwindcss'
+          - 'autoprefixer'
+          - 'postcss'
+      supabase:
+        patterns:
+          - '@supabase/*'
+          - 'supabase'
+
+  # --- GitHub Actions ---
+  - package-ecosystem: 'github-actions'
+    directory: '/'
+    schedule:
+      interval: 'weekly'
+      day: 'monday'
+    labels:
+      - 'dependencies'
+      - 'ci'

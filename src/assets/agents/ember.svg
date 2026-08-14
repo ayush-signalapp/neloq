@@ -1,0 +1,33 @@
+<svg viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle - Berry -->
+  <circle cx="64" cy="64" r="64" fill="#86198F"/>
+
+  <!-- Subtle warm inner glow -->
+  <circle cx="64" cy="64" r="52" fill="#F5D0FE" opacity="0.06"/>
+
+  <!-- Figure silhouette - Darker Berry -->
+  <!-- Head - slightly larger ratio (thoughtful) -->
+  <circle cx="64" cy="40" r="15" fill="#6B1476"/>
+
+  <!-- Neck -->
+  <rect x="58" y="53" width="12" height="11" fill="#6B1476"/>
+
+  <!-- Shoulders/Torso - Softer, rounder curve (warm, approachable) -->
+  <path
+    d="M30 108
+       C30 78, 46 66, 64 66
+       C82 66, 98 78, 98 108
+       L30 108 Z"
+    fill="#6B1476"
+  />
+
+  <!-- Subtle warm glow highlight -->
+  <path
+    d="M40 88 C52 78, 76 78, 88 88"
+    stroke="#F5D0FE"
+    stroke-width="2"
+    stroke-linecap="round"
+    opacity="0.2"
+    fill="none"
+  />
+</svg>

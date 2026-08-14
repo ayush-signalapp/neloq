@@ -1,0 +1,30 @@
+<svg viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle - Slate -->
+  <circle cx="64" cy="64" r="64" fill="#475569"/>
+
+  <!-- Figure silhouette - Darker Slate -->
+  <!-- Head -->
+  <circle cx="64" cy="40" r="16" fill="#334155"/>
+
+  <!-- Neck -->
+  <rect x="58" y="54" width="12" height="10" fill="#334155"/>
+
+  <!-- Shoulders/Torso - Broader for "guardian" feel -->
+  <path
+    d="M28 108
+       C28 84, 40 70, 64 70
+       C88 70, 100 84, 100 108
+       L28 108 Z"
+    fill="#334155"
+  />
+
+  <!-- Subtle highlight arc on shoulders -->
+  <path
+    d="M38 90 C50 80, 78 80, 90 90"
+    stroke="#CBD5E1"
+    stroke-width="2"
+    stroke-linecap="round"
+    opacity="0.2"
+    fill="none"
+  />
+</svg>

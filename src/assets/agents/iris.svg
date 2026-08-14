@@ -1,0 +1,33 @@
+<svg viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle - Ocean -->
+  <circle cx="64" cy="64" r="64" fill="#0D7377"/>
+
+  <!-- Figure silhouette - Darker Ocean -->
+  <!-- Head - slightly higher position (alert, watching) -->
+  <circle cx="64" cy="38" r="15" fill="#0A5A5D"/>
+
+  <!-- Neck -->
+  <rect x="58" y="51" width="12" height="11" fill="#0A5A5D"/>
+
+  <!-- Shoulders/Torso - Slimmer for "analytical" feel -->
+  <path
+    d="M32 108
+       C32 82, 46 68, 64 68
+       C82 68, 96 82, 96 108
+       L32 108 Z"
+    fill="#0A5A5D"
+  />
+
+  <!-- Subtle "lens" highlight on head (observant) -->
+  <circle cx="70" cy="35" r="5" fill="#99F6E4" opacity="0.15"/>
+
+  <!-- Subtle highlight arc -->
+  <path
+    d="M42 88 C52 78, 76 78, 86 88"
+    stroke="#99F6E4"
+    stroke-width="2"
+    stroke-linecap="round"
+    opacity="0.2"
+    fill="none"
+  />
+</svg>

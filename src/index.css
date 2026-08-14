@@ -1,0 +1,261 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here.
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* neloq Design System — Warm Charcoal */
+
+    /* ===== BASE PALETTE ===== */
+    --background: 60 9% 98%; /* Cream #FAFAF9 */
+    --foreground: 20 14% 11%; /* Ink #1C1917 */
+    --card: 0 0% 100%;
+    --card-foreground: 20 14% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 20 14% 11%;
+    --primary: 20 14% 15%; /* Charcoal #292524 */
+    --primary-foreground: 60 9% 98%;
+    --secondary: 30 6% 91%; /* Sand #E7E5E4 */
+    --secondary-foreground: 20 14% 11%;
+    --muted: 60 9% 98%; /* Cream #FAFAF9 */
+    --muted-foreground: 25 6% 33%; /* Stone #57534E */
+    --accent: 30 6% 91%;
+    --accent-foreground: 20 14% 11%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 30 6% 91%; /* Sand #E7E5E4 */
+    --input: 30 6% 91%;
+    --ring: 20 14% 15%;
+    --radius: 0.5rem;
+
+    /* ===== BRAND TOKENS — WARM CHARCOAL ===== */
+    --brand-ink: 20 14% 11%; /* #1C1917 */
+    --brand-charcoal: 20 10% 15%; /* #292524 */
+    --brand-stone: 25 6% 33%; /* #57534E */
+    --brand-pebble: 30 4% 64%; /* #A8A29E */
+    --brand-sand: 30 6% 91%; /* #E7E5E4 */
+    --brand-cream: 60 9% 98%; /* #FAFAF9 */
+
+    /* ===== AGENT COLORS — DEEP CALM ===== */
+    --agent-atlas: 215 14% 34%; /* Slate #475569 */
+    --agent-iris: 181 79% 26%; /* Ocean #0D7377 */
+    --agent-phoenix: 90 15% 36%; /* Sage #5B6B4F */
+    --agent-ember: 292 77% 33%; /* Berry #86198F */
+
+    /* ===== SYSTEM STATES ===== */
+    --state-success: 142 71% 37%; /* #16A34A */
+    --state-warning: 33 95% 44%; /* #D97706 */
+    --state-error: 0 72% 51%; /* #DC2626 */
+    --state-info: 217 91% 60%; /* #3B82F6 */
+
+    /* Premium shadows */
+    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+
+    /* Sidebar tokens */
+    --sidebar-background: 60 9% 98%;
+    --sidebar-foreground: 25 6% 33%;
+    --sidebar-primary: 20 14% 15%;
+    --sidebar-primary-foreground: 60 9% 98%;
+    --sidebar-accent: 30 6% 91%;
+    --sidebar-accent-foreground: 20 14% 11%;
+    --sidebar-border: 30 6% 91%;
+    --sidebar-ring: 20 14% 15%;
+  }
+
+  .dark {
+    --background: 20 14% 11%; /* Ink */
+    --foreground: 60 9% 98%; /* Cream */
+    --card: 20 10% 15%;
+    --card-foreground: 60 9% 98%;
+    --popover: 20 10% 15%;
+    --popover-foreground: 60 9% 98%;
+    --primary: 60 9% 98%;
+    --primary-foreground: 20 14% 11%;
+    --secondary: 20 10% 15%;
+    --secondary-foreground: 60 9% 98%;
+    --muted: 20 10% 15%;
+    --muted-foreground: 30 4% 64%;
+    --accent: 20 10% 15%;
+    --accent-foreground: 60 9% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 20 10% 15%;
+    --input: 20 10% 15%;
+    --ring: 60 9% 98%;
+    --chart-1: 215 14% 34%;
+    --chart-2: 181 79% 26%;
+    --chart-3: 90 15% 36%;
+    --chart-4: 292 77% 33%;
+    --chart-5: 142 71% 37%;
+
+    /* Brand tokens stay the same */
+    --brand-ink: 20 14% 11%;
+    --brand-charcoal: 20 10% 15%;
+    --brand-stone: 25 6% 33%;
+    --brand-pebble: 30 4% 64%;
+    --brand-sand: 30 6% 91%;
+    --brand-cream: 60 9% 98%;
+
+    --sidebar-background: 20 14% 11%;
+    --sidebar-foreground: 30 4% 64%;
+    --sidebar-primary: 60 9% 98%;
+    --sidebar-primary-foreground: 20 14% 11%;
+    --sidebar-accent: 20 10% 15%;
+    --sidebar-accent-foreground: 60 9% 98%;
+    --sidebar-border: 20 10% 15%;
+    --sidebar-ring: 60 9% 98%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-muted text-foreground font-normal;
+    font-family:
+      'Plus Jakarta Sans',
+      'Inter',
+      -apple-system,
+      BlinkMacSystemFont,
+      'Segoe UI',
+      'Roboto',
+      'Oxygen',
+      'Ubuntu',
+      'Cantarell',
+      sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-bold;
+  }
+  button {
+    @apply transition-all duration-150;
+  }
+}
+
+@layer utilities {
+  .table-row-hover {
+    @apply transition-colors duration-150 hover:bg-muted/50;
+  }
+
+  /* Thin scrollbar utility */
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: hsl(var(--border)) transparent;
+  }
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background-color: hsl(var(--border));
+    border-radius: 3px;
+  }
+
+  /* Slide animations for command menu */
+  .animate-slide-in-from-right {
+    animation: slideInFromRight 0.15s ease-out;
+  }
+  .animate-slide-in-from-left {
+    animation: slideInFromLeft 0.15s ease-out;
+  }
+}
+
+@keyframes slideInFromRight {
+  from {
+    transform: translateX(10px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideInFromLeft {
+  from {
+    transform: translateX(-10px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* Staggered cascade animation for resurrection run cards */
+@keyframes cascadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-cascade-in {
+  animation: cascadeIn 0.3s ease-out forwards;
+}
+
+/* Green pulse animation for active run skeleton */
+@keyframes greenPulse {
+  0%,
+  100% {
+    opacity: 0.3;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+.animate-green-pulse {
+  animation: greenPulse 2s ease-in-out infinite;
+}
+
+/* Welcome → Workstation transition animations */
+@keyframes fadeOutDown {
+  from {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-out-down {
+  animation: fadeOutDown 0.4s ease-out forwards;
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.4s ease-out forwards;
+}
